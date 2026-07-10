@@ -56,8 +56,8 @@ public class Main {
         }
     }
 
-    //agregar: una barrita por cada notificacion, para ver rapido la proporcion
+    //agrega simbolo para ver la proporcion segun cuantos sean (puse una estrellita para esto)
     static String barra(int n) {
-        return "#".repeat(n);
+        return "★".repeat(n);
     }
 }
